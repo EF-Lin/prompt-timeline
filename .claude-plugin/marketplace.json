@@ -1,0 +1,11 @@
+{
+  "name": "prompt-timeline",
+  "owner": { "name": "EF-Lin" },
+  "plugins": [
+    {
+      "name": "prompt-timeline",
+      "source": "./",
+      "description": "A timeline of your prompts in a side pane: numbered tags in the transcript, stars, and a starred-only filter."
+    }
+  ]
+}

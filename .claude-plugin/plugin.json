@@ -1,0 +1,6 @@
+{
+  "name": "prompt-timeline",
+  "version": "1.0.0",
+  "description": "A timeline of your prompts in a side pane: numbered tags in the transcript, stars, and a starred-only filter.",
+  "license": "MIT"
+}
